@@ -13,7 +13,6 @@ function Login() {
     e.preventDefault();
     setError('');
     
-    // 1. Validasi Input Dasar
     if (!nisn || !password) {
       setError('NISN dan Password wajib diisi!');
       return;
@@ -25,12 +24,7 @@ function Login() {
 
     setLoading(true);
 
-    // Simulasi loading jaringan selama 1.5 detik
     setTimeout(() => {
-      // 2. Ambil daftar NISN yang sudah memilih dari localStorage global
-      const votedList = JSON.parse(localStorage.getItem('globalVotedList')) || [];
-
-      // 3. Cari kecocokan data siswa di database lokal
       const siswaFound = studentsData.find(
         (s) => s.nisn === nisn && s.password === password
       );
@@ -41,14 +35,6 @@ function Login() {
         return;
       }
 
-      // 4. VALIDASI ANTI-DOUBLE VOTE (Cek apakah NISN sudah ada di daftar globalVotedList)
-      if (votedList.includes(siswaFound.nisn)) {
-        setError('Mohon maaf, Anda sudah menggunakan hak suara sebelumnya! Hak suara hanya berlaku 1 kali.');
-        setLoading(false);
-        return;
-      }
-
-      // 5. Jika lolos semua pengecekan, buat token sesi login
       localStorage.setItem('userToken', `token-${siswaFound.nisn}`);
       localStorage.setItem('userData', JSON.stringify(siswaFound));
       
@@ -65,7 +51,6 @@ function Login() {
           <p className="text-slate-400 mt-2 text-sm">Silakan login untuk menggunakan hak suara Anda</p>
         </div>
 
-        {/* Box Pesan Error */}
         {error && (
           <div className="mb-4 p-3 bg-rose-500/10 border border-rose-500/40 text-rose-400 rounded-lg text-sm text-center">
             {error}

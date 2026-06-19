@@ -7,20 +7,17 @@ function App() {
   return (
     <BrowserRouter>
       <Routes>
-        {/* Route Publik */}
         <Route path="/login" element={<Login />} />
 
-        {/* Route Terproteksi */}
-        <Route 
-          path="/dashboard" 
+        <Route
+          path="/dashboard"
           element={
             <ProtectedRoute>
               <Dashboard />
             </ProtectedRoute>
-          } 
+          }
         />
 
-        {/* Jika URL asal-asalan, otomatis lempar ke login */}
         <Route path="*" element={<Navigate to="/login" replace />} />
       </Routes>
     </BrowserRouter>

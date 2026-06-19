@@ -1,42 +1,67 @@
-// src/data/students.js
-export const europeanNames = [
-  "Oliver Smith", "Emma Watson", "Liam Dubois", "Sophia Martinez", "Noah Müller",
-  "Mia Bianchi", "Lucas Lefebvre", "Amelia Novak", "Ethan Hansen", "Ava Anderson",
-  "Mason Fischer", "Harper Gallagher", "Logan O'Connor", "Ella Peters", "Alexander Rossi",
-  "Aria Lindqvist", "James Campbell", "Evelyn Nowak", "Elijah De Jong", "Abigail Morozov",
-  "Benjamin Silva", "Avery Murphy", "Lucas Jensen", "Scarlett Davies", "Henry Taylor",
-  "Chloe Wilson", "Sebastian Thomas", "Victoria Roberts", "Jack Evans", "Madison Johnson",
-  "Owen Jones", "Luna Robinson", "Samuel Wright", "Grace Thompson", "Matthew Walker",
-  "Chloe Ryan", "David Green", "Zoey Edwards", "Joseph Hill", "Penelope Flores",
-  "Jackson Baker", "Lily Adams", "Levi Nelson", "Beatrice Carter", "Daniel Mitchell",
-  "Aurora Perez", "William Roberts", "Alice Turner", "Michael Phillips", "Charlotte Campbell"
+export const studentsData = [
+  { nisn: "0026000001", password: "siswa01", nama: "Oliver Smith", kelas: "12 RPL 1", sudahMemilih: false },
+  { nisn: "0026000002", password: "siswa02", nama: "Emma Watson", kelas: "12 RPL 2", sudahMemilih: false },
+  { nisn: "0026000003", password: "siswa03", nama: "Liam Dubois", kelas: "11 RPL 1", sudahMemilih: false },
+  { nisn: "0026000004", password: "siswa04", nama: "Sophia Martinez", kelas: "11 RPL 2", sudahMemilih: false },
+  { nisn: "0026000005", password: "siswa05", nama: "Noah Müller", kelas: "10 RPL 1", sudahMemilih: false },
+  { nisn: "0026000006", password: "siswa06", nama: "Mia Bianchi", kelas: "10 RPL 2", sudahMemilih: false },
+  { nisn: "0026000007", password: "siswa07", nama: "Lucas Lefebvre", kelas: "12 RPL 1", sudahMemilih: false },
+  { nisn: "0026000008", password: "siswa08", nama: "Amelia Novak", kelas: "12 RPL 2", sudahMemilih: false },
+  { nisn: "0026000009", password: "siswa09", nama: "Ethan Hansen", kelas: "11 RPL 1", sudahMemilih: false },
+  { nisn: "0026000010", password: "siswa10", nama: "Ava Anderson", kelas: "11 RPL 2", sudahMemilih: false },
+  { nisn: "0026000011", password: "siswa11", nama: "Mason Fischer", kelas: "10 RPL 1", sudahMemilih: false },
+  { nisn: "0026000012", password: "siswa12", nama: "Harper Gallagher", kelas: "10 RPL 2", sudahMemilih: false },
+  { nisn: "0026000013", password: "siswa13", nama: "Logan O'Connor", kelas: "12 RPL 1", sudahMemilih: false },
+  { nisn: "0026000014", password: "siswa14", nama: "Ella Peters", kelas: "12 RPL 2", sudahMemilih: false },
+  { nisn: "0026000015", password: "siswa15", nama: "Alexander Rossi", kelas: "11 RPL 1", sudahMemilih: false },
+  { nisn: "0026000016", password: "siswa16", nama: "Aria Lindqvist", kelas: "11 RPL 2", sudahMemilih: false },
+  { nisn: "0026000017", password: "siswa17", nama: "James Fernandez", kelas: "10 RPL 1", sudahMemilih: false },
+  { nisn: "0026000018", password: "siswa18", nama: "Evelyn Nowak", kelas: "10 RPL 2", sudahMemilih: false },
+  { nisn: "0026000019", password: "siswa19", nama: "Elijah De Jong", kelas: "12 RPL 1", sudahMemilih: false },
+  { nisn: "0026000020", password: "siswa20", nama: "Abigail Morozov", kelas: "12 RPL 2", sudahMemilih: false },
+  { nisn: "0026000021", password: "siswa21", nama: "Benjamin Silva", kelas: "11 RPL 1", sudahMemilih: false },
+  { nisn: "0026000022", password: "siswa22", nama: "Avery Murphy", kelas: "11 RPL 2", sudahMemilih: false },
+  { nisn: "0026000023", password: "siswa23", nama: "Lucas Jensen", kelas: "10 RPL 1", sudahMemilih: false },
+  { nisn: "0026000024", password: "siswa24", nama: "Scarlett Davies", kelas: "10 RPL 2", sudahMemilih: false },
+  { nisn: "0026000025", password: "siswa25", nama: "Henry Taylor", kelas: "12 RPL 1", sudahMemilih: false },
+  { nisn: "0026000026", password: "siswa26", nama: "Chloe Wilson", kelas: "12 RPL 2", sudahMemilih: false },
+  { nisn: "0026000027", password: "siswa27", nama: "Sebastian Thomas", kelas: "11 RPL 1", sudahMemilih: false },
+  { nisn: "0026000028", password: "siswa28", nama: "Victoria Roberts", kelas: "11 RPL 2", sudahMemilih: false },
+  { nisn: "0026000029", password: "siswa29", nama: "Jack Evans", kelas: "10 RPL 1", sudahMemilih: false },
+  { nisn: "0026000030", password: "siswa30", nama: "Madison Johnson", kelas: "10 RPL 2", sudahMemilih: false },
+  { nisn: "0026000031", password: "siswa31", nama: "Owen Jones", kelas: "12 RPL 1", sudahMemilih: false },
+  { nisn: "0026000032", password: "siswa32", nama: "Luna Robinson", kelas: "12 RPL 2", sudahMemilih: false },
+  { nisn: "0026000033", password: "siswa33", nama: "Samuel Wright", kelas: "11 RPL 1", sudahMemilih: false },
+  { nisn: "0026000034", password: "siswa34", nama: "Grace Thompson", kelas: "11 RPL 2", sudahMemilih: false },
+  { nisn: "0026000035", password: "siswa35", nama: "Matthew Walker", kelas: "10 RPL 1", sudahMemilih: false },
+  { nisn: "0026000036", password: "siswa36", nama: "Chloe Ryan", kelas: "10 RPL 2", sudahMemilih: false },
+  { nisn: "0026000037", password: "siswa37", nama: "David Green", kelas: "12 RPL 1", sudahMemilih: false },
+  { nisn: "0026000038", password: "siswa38", nama: "Zoey Edwards", kelas: "12 RPL 2", sudahMemilih: false },
+  { nisn: "0026000039", password: "siswa39", nama: "Joseph Hill", kelas: "11 RPL 1", sudahMemilih: false },
+  { nisn: "0026000040", password: "siswa40", nama: "Penelope Flores", kelas: "11 RPL 2", sudahMemilih: false },
+  { nisn: "0026000041", password: "siswa41", nama: "Jackson Baker", kelas: "10 RPL 1", sudahMemilih: false },
+  { nisn: "0026000042", password: "siswa42", nama: "Lily Adams", kelas: "10 RPL 2", sudahMemilih: false },
+  { nisn: "0026000043", password: "siswa43", nama: "Levi Nelson", kelas: "12 RPL 1", sudahMemilih: false },
+  { nisn: "0026000044", password: "siswa44", nama: "Beatrice Carter", kelas: "12 RPL 2", sudahMemilih: false },
+  { nisn: "0026000045", password: "siswa45", nama: "Daniel Mitchell", kelas: "11 RPL 1", sudahMemilih: false },
+  { nisn: "0026000046", password: "siswa46", nama: "Aurora Perez", kelas: "11 RPL 2", sudahMemilih: false },
+  { nisn: "0026000047", password: "siswa47", nama: "William Roberts", kelas: "10 RPL 1", sudahMemilih: false },
+  { nisn: "0026000048", password: "siswa48", nama: "Alice Turner", kelas: "10 RPL 2", sudahMemilih: false },
+  { nisn: "0026000049", password: "siswa49", nama: "Michael Phillips", kelas: "12 RPL 1", sudahMemilih: false },
+  { nisn: "0026000050", password: "siswa50", nama: "Charlotte Jones", kelas: "12 RPL 2", sudahMemilih: false }
 ];
 
-export const studentsData = Array.from({ length: 50 }, (_, index) => {
-  const id = index + 1;
-  const nomorUrut = String(id).padStart(2, '0');
-  const nisn = `0026${String(id).padStart(6, '0')}`;
-  
-  return {
-    nisn: nisn,
-    password: `siswa${nomorUrut}`,
-    nama: europeanNames[index] || `Student ${id}`,
-    kelas: `${10 + (id % 3)} International RPL ${1 + (id % 2)}`,
-    sudahMemilih: false
-  };
-});
-
 export const kandidatData = [
-  { 
-    id: 1, 
-    nama: "Arkan & Bella", 
-    foto: "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=400&h=400&fit=crop", // Foto Paslon 1
-    visi: "Mewujudkan OSIS yang aktif, kreatif, dan berbasis teknologi masa kini." 
+  {
+    id: 1,
+    nama: "Maximilian Arthur Moreau & Seraphina Tesalonica Campbell",
+    foto: "/paslon1.jpeg",
+    visi: "Transformasi digital total menuju ekosistem sekolah yang adaptif, inovatif, dan berwawasan global, tanpa melupakan kesejahteraan mental (mental health) seluruh siswa." 
   },
-  { 
-    id: 2, 
-    nama: "Candra & Dewa", 
-    foto: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=400&h=400&fit=crop", // Foto Paslon 2
-    visi: "Menciptakan lingkungan sekolah yang inklusif, disiplin, dan peduli lingkungan." 
+  {
+    id: 2,
+    nama: "Leonardo Nicholas Smith & Amberlynn Sapphire Blake",
+    foto: "/paslon2.jpeg",
+    visi: "Mewujudkan OSIS yang inklusif dan progresif melalui kolaborasi lintas kelas, pengembangan bakat internasional, serta penguatan aksi sosial lingkungan yang nyata." 
   }
 ];
